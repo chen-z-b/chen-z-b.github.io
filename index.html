@@ -53,7 +53,7 @@
       --rule: #ddd8cf;
       --background: #ffffff;
       --link: #434f12;           /* deep olive: link colour */
-      --brush: rgba(192, 64, 0, 0.16);  /* mahogany: hover highlight */
+      --brush: #c04000;          /* mahogany: hover underline */
     }
 
     body {
@@ -94,17 +94,18 @@
     a {
       color: var(--link);
       text-decoration: none;
-      /* mahogany highlight that sweeps in from the left on hover;
-         drawn as a background so it follows links that wrap across lines */
+      /* mahogany underline drawn from left to right on hover;
+         a background line, so it follows links that wrap across lines */
       background-image: linear-gradient(var(--brush), var(--brush));
       background-repeat: no-repeat;
-      background-position: 0 0;
-      background-size: 0% 100%;
-      transition: background-size 0.45s ease, color 0.3s ease;
+      background-position: 0 100%;
+      background-size: 0% 1.5px;
+      padding-bottom: 1px;
+      transition: background-size 0.4s ease;
     }
 
     a:hover,
-    a:focus-visible { background-size: 100% 100%; color: var(--text); }
+    a:focus-visible { background-size: 100% 1.5px; }
 
     .meta {
       font-size: 15.5px;
