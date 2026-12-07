@@ -122,11 +122,6 @@
       font-style: italic;
     }
 
-    .presented {
-      margin-top: 3px;
-      color: var(--muted);
-      font-size: 16px;
-    }
 
     details { margin-top: 4px; }
 
@@ -150,6 +145,14 @@
       font-size: 16px;
       line-height: 1.55;
     }
+
+    /* Talks: paper title, then venue rows with the date flush right (as in the CV) */
+    .talk { margin: 0 0 18px; }
+    .venues { width: 100%; border-collapse: collapse; margin-top: 3px; font-size: 16.5px; }
+    .venues td { padding: 2px 0; vertical-align: top; }
+    .venues td:first-child { padding-left: 1.2em; padding-right: 16px; }
+    .venues .date { width: 4.8em; text-align: right; color: var(--light); font-size: 15.5px;
+      font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
 
     .misc p { margin-bottom: 8px; }
 
@@ -187,44 +190,15 @@
       <p class="meta">CV (PDF): coming soon</p>
     </section>
 
+    <!-- News: empty for now. To add an item, uncomment and fill in.
     <section>
       <h2>News</h2>
       <dl class="news">
-        <!-- AAMAS-START: uncomment after acceptance (decision due 22.12.2026)
-        <dt>[date]</dt>
-        <dd>
-          &ldquo;Agreeing That It Matters&rdquo; accepted at
-          AAMAS 2027; presenting it at the conference.
-        </dd>
-        AAMAS-END -->
-
-        <dt>11.2026</dt>
-        <dd>
-          Presented &ldquo;Countering Indispensabilist Platonism&rdquo; at
-          <a href="https://psa26.oa-event.com/">PSA 2026</a> (UCSD); the paper appears in the
-          PSA 2026 proceedings of <i>Philosophy of Science</i>.
-        </dd>
-
-        <dt>11.2026</dt>
-        <dd>
-          Talk at
-          <a href="https://www.philosophie.lmu.de/mcmp/en/latest-news/events-overview/event/universality-and-indifference-is-logic-neutral-9423941a.html"><i>Universality and Indifference: Is Logic Neutral?</i></a>,
-          LMU Munich.
-        </dd>
-
-        <dt>08.2026</dt>
-        <dd>
-          Talk at the <a href="https://analyticphilosophy.eu/ecap12/">12th European Congress of Analytic Philosophy</a>
-          (ECAP 12), Complutense, Madrid.
-        </dd>
-
-        <dt>07.2026</dt>
-        <dd>
-          Talk at the <a href="https://sites.google.com/view/euro-metaphysics-congress/conference-program">Inaugural European Congress for Metaphysics</a>,
-          LMU Munich.
-        </dd>
+        <dt>MM.YYYY</dt>
+        <dd>...</dd>
       </dl>
     </section>
+    -->
 
     <section>
       <h2>Publications</h2>
@@ -246,12 +220,6 @@
             <summary></summary>
             <div class="abstract">Abstract coming soon.</div>
           </details>
-          <div class="presented">
-            Presented at
-            <a href="https://psa26.oa-event.com/">PSA 2026</a> (UCSD) &middot;
-            <a href="https://sites.google.com/view/euro-metaphysics-congress/conference-program">European Congress for Metaphysics</a> (LMU Munich) &middot;
-            <a href="https://socmetsci.org/2026">SMS 2026</a> (Toronto; <a href="sms26.pdf">handout</a>)
-          </div>
         </li>
       </ul>
     </section>
@@ -262,6 +230,43 @@
         <li><div class="title">Non-Vacuist Counterpossible Semantics and the Mathematical Test for Alternative Logic</div></li>
         <li><div class="title">Abductive Reasoning and Evidential Bearing: Explanations in Bayesian Confirmation</div></li>
       </ul>
+    </section>
+
+    <section>
+      <h2>Talks</h2>
+
+      <!-- AAMAS-START: uncomment after acceptance (decision due 22.12.2026)
+      <div class="talk">
+        <div class="title">Agreeing That It Matters: The Topology of Agreed Causal Relevance in Probabilistic Aggregation</div>
+        <table class="venues">
+          <tr><td>26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027), [location]</td><td class="date">[date]</td></tr>
+        </table>
+      </div>
+      AAMAS-END -->
+
+      <div class="talk">
+        <div class="title">Non-Vacuist Counterpossible Semantics and the Mathematical Test for Alternative Logic</div>
+        <table class="venues">
+          <tr><td><a href="https://www.philosophie.lmu.de/mcmp/en/latest-news/events-overview/event/universality-and-indifference-is-logic-neutral-9423941a.html">Universality and Indifference: Is Logic Neutral?</a>, LMU Munich</td><td class="date">11/2026</td></tr>
+        </table>
+      </div>
+
+      <div class="talk">
+        <div class="title">Abductive Reasoning and Evidential Bearing: Explanations in Bayesian Confirmation</div>
+        <table class="venues">
+          <tr><td><a href="https://analyticphilosophy.eu/ecap12/">12th European Congress of Analytic Philosophy (ECAP)</a>, Complutense, Madrid</td><td class="date">08/2026</td></tr>
+          <tr><td><a href="https://www.socphilpsych.org/meetings.html">52nd Annual Meeting of the Society for Philosophy &amp; Psychology (SPP)</a>, Johns Hopkins (<i>accepted with travel award; declined</i>)</td><td class="date">06/2026</td></tr>
+        </table>
+      </div>
+
+      <div class="talk">
+        <div class="title">Countering Indispensabilist Platonism</div>
+        <table class="venues">
+          <tr><td><a href="https://psa26.oa-event.com/">30th Biennial Meeting of the Philosophy of Science Association (PSA)</a>, UCSD</td><td class="date">11/2026</td></tr>
+          <tr><td><a href="https://sites.google.com/view/euro-metaphysics-congress/conference-program">Inaugural European Congress for Metaphysics</a>, LMU Munich</td><td class="date">07/2026</td></tr>
+          <tr><td><a href="https://socmetsci.org/2026">11th Society for the Metaphysics of Science Conference (SMS)</a>, University of Toronto &middot; <a href="sms26.pdf">handout</a></td><td class="date">05/2026</td></tr>
+        </table>
+      </div>
     </section>
 
     <section class="misc">
