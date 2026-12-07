@@ -5,12 +5,47 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chen Zhibin</title>
   <meta name="description" content="Chen Zhibin, M.A. student in Logic and Philosophy of Science at the Munich Center for Mathematical Philosophy (MCMP), LMU Munich.">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Chen Zhibin">
+  <meta property="og:description" content="M.A. student in Logic and Philosophy of Science at the Munich Center for Mathematical Philosophy (MCMP), LMU Munich.">
+  <meta property="og:url" content="https://chenzhibin.org/">
+  <link rel="canonical" href="https://chenzhibin.org/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Chen Zhibin",
+    "url": "https://chenzhibin.org/",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Munich Center for Mathematical Philosophy (MCMP), LMU Munich",
+      "url": "https://www.philosophie.lmu.de/mcmp/en/"
+    },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "KU Leuven" },
+    "knowsAbout": ["Epistemology", "Philosophy of Science", "Logic", "Metaphysics", "Social Choice Theory"],
+    "sameAs": [
+      "https://philpeople.org/profiles/chen-zhibin",
+      "https://orcid.org/0009-0006-9560-7033"
+    ]
+  }
+  </script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23fcfcfd'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='22' text-anchor='middle' fill='%23c04000'%3EC%3C/text%3E%3C/svg%3E">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;1,400&display=swap">
   <style>
+    /* Spectral (SIL Open Font License, see fonts/OFL.txt), served from this site */
+    @font-face { font-family: "Spectral"; font-style: italic; font-weight: 400; font-display: swap;
+      src: url("fonts/spectral-400i-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: "Spectral"; font-style: italic; font-weight: 400; font-display: swap;
+      src: url("fonts/spectral-400i-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: "Spectral"; font-style: normal; font-weight: 400; font-display: swap;
+      src: url("fonts/spectral-400-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: "Spectral"; font-style: normal; font-weight: 400; font-display: swap;
+      src: url("fonts/spectral-400-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: "Spectral"; font-style: normal; font-weight: 600; font-display: swap;
+      src: url("fonts/spectral-600-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: "Spectral"; font-style: normal; font-weight: 600; font-display: swap;
+      src: url("fonts/spectral-600-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
     :root {
       --text: #1b1818;
       --muted: #4a4545;
@@ -166,6 +201,14 @@
       .news { grid-template-columns: 1fr; row-gap: 0; }
       .news dd { margin-bottom: 10px; }
     }
+
+    /* phones: put the date under the venue instead of in a squeezed right column */
+    @media (max-width: 600px) {
+      .venues tr { display: block; padding: 3px 0; }
+      .venues td { display: block; padding: 0; }
+      .venues td:first-child { padding-right: 0; }
+      .venues .date { width: auto; text-align: left; padding-left: 1.2em; font-size: 13.5px; }
+    }
   </style>
 </head>
 
@@ -197,7 +240,9 @@
             el.innerHTML = '<a href="mailto:' + a + '">' + a + '</a>';
           })();
         </script>
-        &middot; CV (PDF): coming soon
+        &middot; <a href="https://philpeople.org/profiles/chen-zhibin">PhilPeople</a>
+        &middot; <a href="https://orcid.org/0009-0006-9560-7033">ORCID</a>
+        <!-- CV: add once the public version is ready, e.g. &middot; <a href="cv.pdf">CV (PDF)</a> -->
       </p>
     </section>
 
@@ -227,10 +272,12 @@
         <li>
           <div class="title">Countering Indispensabilist Platonism: <span class="subtitle">The Counterfactual Model and Distinctively Mathematical Explanations</span></div>
           <div class="venue"><i>Philosophy of Science</i> (PSA 2026 Contributed Papers Proceedings), forthcoming.</div>
+          <!-- Abstract: uncomment and fill in once ready
           <details>
             <summary></summary>
-            <div class="abstract">Abstract coming soon.</div>
+            <div class="abstract">...</div>
           </details>
+          -->
         </li>
       </ul>
     </section>
@@ -290,16 +337,15 @@
     </section>
 
     <section class="misc">
-      <h2>Misc.</h2>
+      <h2>Summer Schools</h2>
       <p>
-        Summer schools:
         <a href="https://hamburgersommerkurs.wordpress.com/">Hamburg/Vienna 2026</a> (Kit Fine) &middot;
         <a href="https://socmetsci.org/2025-summer-school">SMS 2025</a> (Daniel Kostic &amp; James Woodward) &middot;
         <a href="https://www.mathsummer.philosophie.uni-muenchen.de/">MCMP 2024</a> (Jingyi Wu &amp; Sara Uckelman).
       </p>
     </section>
 
-    <footer>Last revised on December 2026.</footer>
+    <footer>Last revised in December 2026.</footer>
   </main>
 </body>
 </html>
