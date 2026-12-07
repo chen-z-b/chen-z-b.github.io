@@ -119,6 +119,11 @@
 
     details { margin-top: 4px; }
 
+    /* materials row: [Handout] [Poster] ... then [Abstract] on the same line */
+    .links { display: inline-block; margin: 4px 0.6em 0 0; font-size: 14.5px; }
+    .links + details.inline { display: inline; }
+    .links + details.inline[open] .abstract { display: block; }
+
     summary {
       display: inline;
       cursor: pointer;
@@ -220,7 +225,9 @@
         <li>
           <div class="title">Countering Indispensabilist Platonism: <span class="subtitle">The Counterfactual Model and Distinctively Mathematical Explanations</span></div>
           <div class="venue"><i>Philosophy of Science</i> (PSA 2026 Contributed Papers Proceedings), forthcoming.</div>
-          <details>
+          <!-- Materials shared by every appearance of this project (talks included) -->
+          <div class="links"><a href="sms26.pdf">[Handout]</a></div>
+          <details class="inline">
             <summary></summary>
             <div class="abstract">Abstract coming soon.</div>
           </details>
@@ -231,7 +238,10 @@
     <section>
       <h2>Work in Progress</h2>
       <ul class="papers">
-        <li><div class="title">Non-Vacuist Counterpossible Semantics and the Mathematical Test for Alternative Logic</div></li>
+        <li>
+          <div class="title">Non-Vacuist Counterpossible Semantics and the Mathematical Test for Alternative Logic</div>
+          <div class="links"><a href="cm.pdf">[Poster]</a></div>
+        </li>
         <li><div class="title">Abductive Reasoning and Evidential Bearing: <span class="subtitle">Explanations in Bayesian Confirmation</span></div></li>
       </ul>
     </section>
@@ -267,7 +277,7 @@
         <table class="venues">
           <tr><td><a href="https://psa26.oa-event.com/">30th Biennial Meeting of the Philosophy of Science Association (PSA)</a>, UCSD</td><td class="date">11/2026</td></tr>
           <tr><td><a href="https://sites.google.com/view/euro-metaphysics-congress/conference-program">Inaugural European Congress for Metaphysics</a>, LMU Munich</td><td class="date">07/2026</td></tr>
-          <tr><td><a href="https://socmetsci.org/2026">11th Society for the Metaphysics of Science Conference (SMS)</a>, University of Toronto &middot; <a href="sms26.pdf">handout</a></td><td class="date">05/2026</td></tr>
+          <tr><td><a href="https://socmetsci.org/2026">11th Society for the Metaphysics of Science Conference (SMS)</a>, University of Toronto</td><td class="date">05/2026</td></tr>
         </table>
       </div>
     </section>
