@@ -57,26 +57,19 @@
     p { margin: 0 0 12px; }
 
     a {
-      position: relative;
-      z-index: 0;
       color: var(--link);
       text-decoration: none;
+      /* olive highlight that sweeps in from the left on hover;
+         drawn as a background so it follows links that wrap across lines */
+      background-image: linear-gradient(var(--olive), var(--olive));
+      background-repeat: no-repeat;
+      background-position: 0 0;
+      background-size: 0% 100%;
+      transition: background-size 0.45s ease;
     }
 
-    /* olive highlight that sweeps in from the left on hover */
-    a::before {
-      content: "";
-      position: absolute;
-      inset: 0 -1px;
-      z-index: -1;
-      background: var(--olive);
-      transform: scaleX(0);
-      transform-origin: left center;
-      transition: transform 0.35s ease;
-    }
-
-    a:hover::before,
-    a:focus-visible::before { transform: scaleX(1); }
+    a:hover,
+    a:focus-visible { background-size: 100% 100%; }
 
     .meta {
       color: var(--light);
