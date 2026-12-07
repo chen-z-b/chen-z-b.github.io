@@ -13,8 +13,8 @@
   <style>
     :root {
       --text: #1b1818;
-      --muted: #5a5555;
-      --light: #8a8484;
+      --muted: #4a4545;
+      --light: #6e6868;
       --rule: #ddd8cf;
       --background: #f9fafb;
       --link: #c04000;           /* mahogany */
@@ -26,14 +26,14 @@
       background: var(--background);
       color: var(--text);
       font-family: Spectral, "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
-      font-size: 16px;
-      line-height: 1.65;
+      font-size: 16.5px;
+      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
       text-rendering: optimizeLegibility;
     }
 
     main {
-      max-width: 760px;
+      max-width: 700px;
       margin: 96px auto 72px;
       padding: 0 32px;
     }
@@ -48,11 +48,12 @@
 
 
     h2 {
-      margin: 44px 0 14px;
+      margin: 56px 0 18px;
       padding-bottom: 5px;
       border-bottom: 1px solid var(--rule);
-      font-size: 12.5px;
+      font-size: 13px;
       font-weight: 600;
+      color: var(--muted);
       letter-spacing: 0.12em;
       text-transform: uppercase;
     }
@@ -75,8 +76,8 @@
     a:focus-visible { background-size: 100% 100%; }
 
     .meta {
-      color: var(--light);
-      font-size: 13.5px;
+      color: var(--muted);
+      font-size: 14.5px;
     }
 
     /* News: date column + text */
@@ -104,13 +105,14 @@
       padding: 0;
     }
 
-    .papers li { margin: 0 0 18px; }
+    .papers li { margin: 0 0 22px; }
 
-    .title { font-weight: 600; }
+    .title { font-size: 17px; font-weight: 600; line-height: 1.45; }
 
     .venue {
-      margin-top: 2px;
-      font-style: italic;
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 15px;
     }
 
 
@@ -120,7 +122,7 @@
       display: inline;
       cursor: pointer;
       color: var(--link);
-      font-size: 13.5px;
+      font-size: 14.5px;
       list-style: none;
     }
 
@@ -133,30 +135,29 @@
       padding: 12px 16px;
       background: #f0f0ee;
       border-radius: 4px;
-      font-size: 14.5px;
-      line-height: 1.55;
+      font-size: 15.5px;
+      line-height: 1.6;
     }
 
     /* Talks: paper title, then venue rows with the date flush right (as in the CV) */
-    .talk { margin: 0 0 18px; }
-    .venues { width: 100%; border-collapse: collapse; margin-top: 3px; font-size: 14.5px; }
+    .talk { margin: 0 0 22px; }
+    .venues { width: 100%; border-collapse: collapse; margin-top: 4px; font-size: 15px; color: var(--muted); }
     .venues td { padding: 2px 0; vertical-align: top; }
     .venues td:first-child { padding-left: 1.2em; padding-right: 16px; }
-    .venues .date { width: 4.8em; text-align: right; color: var(--light); font-size: 13.5px;
+    .venues .date { width: 4.8em; text-align: right; color: var(--light); font-size: 14.5px;
       font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
 
 
     .misc p { margin-bottom: 8px; }
 
     footer {
-      margin-top: 56px;
+      margin-top: 64px;
       color: var(--light);
-      font-size: 13px;
-      font-style: italic;
+      font-size: 14px;
     }
 
     @media (max-width: 800px) {
-      body { font-size: 16px; }
+      body { font-size: 16.5px; }
       main { margin: 56px auto 48px; padding: 0 24px; }
       h1 { font-size: 29px; }
       .news { grid-template-columns: 1fr; row-gap: 0; }
@@ -208,7 +209,7 @@
         <!-- AAMAS-START: uncomment after acceptance (decision due 22.12.2026)
         <li>
           <div class="title">Agreeing That It Matters: The Topology of Agreed Causal Relevance in Probabilistic Aggregation</div>
-          <div class="venue">Proceedings of the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027), forthcoming.</div>
+          <div class="venue"><i>Proceedings of the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)</i>, forthcoming.</div>
           <details>
             <summary></summary>
             <div class="abstract">Proves, using topological social choice theory, that no pooling rule can always preserve several forms of consensus (e.g. causal) in probabilistic judgment aggregation.</div>
@@ -217,7 +218,7 @@
         AAMAS-END -->
         <li>
           <div class="title">Countering Indispensabilist Platonism: The Counterfactual Model and Distinctively Mathematical Explanations</div>
-          <div class="venue">Philosophy of Science (PSA 2026 Contributed Papers Proceedings), forthcoming.</div>
+          <div class="venue"><i>Philosophy of Science</i> (PSA 2026 Contributed Papers Proceedings), forthcoming.</div>
           <details>
             <summary></summary>
             <div class="abstract">Abstract coming soon.</div>
