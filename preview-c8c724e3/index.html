@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chen Zhibin</title>
+  <meta name="description" content="Chen Zhibin, M.A. student in Logic and Philosophy of Science at the Munich Center for Mathematical Philosophy (MCMP), LMU Munich.">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Chen Zhibin">
+  <meta property="og:description" content="M.A. student in Logic and Philosophy of Science at the Munich Center for Mathematical Philosophy (MCMP), LMU Munich.">
+  <meta property="og:url" content="https://chenzhibin.org/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Chen Zhibin",
+    "url": "https://chenzhibin.org/",
+    "affiliation": {
+      "@type": "Organization",
+      "name": "Munich Center for Mathematical Philosophy (MCMP), LMU Munich",
+      "url": "https://www.philosophie.lmu.de/mcmp/en/"
+    },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "KU Leuven" },
+    "knowsAbout": ["Epistemology", "Philosophy of Science", "Logic", "Metaphysics", "Social Choice Theory"],
+    "sameAs": [
+      "https://philpeople.org/profiles/chen-zhibin",
+      "https://orcid.org/0009-0006-9560-7033"
+    ]
+  }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23ffffff'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='22' text-anchor='middle' fill='%23434f12'%3EC%3C/text%3E%3C/svg%3E">
+
+  <style>
+    /* Spectral (SIL Open Font License, see fonts/OFL.txt), served from this site */
+    @font-face { font-family: "Spectral"; font-style: italic; font-weight: 400; font-display: swap;
+      src: url("fonts/spectral-400i-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: "Spectral"; font-style: italic; font-weight: 400; font-display: swap;
+      src: url("fonts/spectral-400i-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: "Spectral"; font-style: normal; font-weight: 400; font-display: swap;
+      src: url("fonts/spectral-400-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: "Spectral"; font-style: normal; font-weight: 400; font-display: swap;
+      src: url("fonts/spectral-400-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: "Spectral"; font-style: normal; font-weight: 600; font-display: swap;
+      src: url("fonts/spectral-600-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: "Spectral"; font-style: normal; font-weight: 600; font-display: swap;
+      src: url("fonts/spectral-600-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+    :root {
+      --text: #1b1818;
+      --muted: #1b1818;          /* secondary text now same as body */
+      --light: #6b6565;          /* the one grey: dates, footer */
+      --rule: #ddd8cf;
+      --background: #ffffff;
+      --link: #434f12;           /* deep olive: link colour */
+      --brush: #a83800;          /* mahogany: hover underline */
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: Spectral, "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+      font-size: 16.5px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 96px auto 72px;
+      padding: 0 32px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 32px;
+      font-weight: 600;
+      line-height: 1.1;
+      letter-spacing: 0.005em;
+    }
+
+
+    h2 {
+      margin: 52px 0 14px;
+      font-size: 21px;
+      font-weight: 600;
+      line-height: 1.3;
+    }
+
+    p { margin: 0 0 12px; }
+
+    a {
+      color: var(--link);
+      text-decoration: none;
+      /* mahogany underline drawn from left to right on hover;
+         a background line, so it follows links that wrap across lines */
+      background-image: linear-gradient(var(--brush), var(--brush));
+      background-repeat: no-repeat;
+      background-position: 0 100%;
+      background-size: 0% 1.5px;
+      padding-bottom: 0;
+      transition: background-size 0.4s ease;
+    }
+
+    a:hover,
+    a:focus-visible { background-size: 100% 1.5px; }
+
+    .meta {
+      font-size: 15.5px;
+    }
+
+    /* News: date column + text */
+    .news {
+      display: grid;
+      grid-template-columns: 5.2em 1fr;
+      column-gap: 14px;
+      row-gap: 8px;
+      margin: 0;
+    }
+
+    .news dt {
+      color: var(--light);
+      font-size: 13.5px;
+      font-variant-numeric: lining-nums tabular-nums;
+      padding-top: 2px;
+    }
+
+    .news dd { margin: 0; }
+
+    /* Papers */
+    .papers {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .papers li { margin: 0 0 22px; }
+
+    /* Paper with a small illustration on the left */
+    .papers li.has-fig {
+      display: grid;
+      grid-template-columns: 88px 1fr;
+      column-gap: 22px;
+      align-items: start;
+    }
+    .papers li.has-fig > .fig { width: 88px; height: 88px; margin-top: 3px; }
+
+    /* Illustration button: click to enlarge in place, click again (or Esc) to shrink */
+    .fig {
+      padding: 0; border: 0; background: none;
+      cursor: zoom-in;
+      border-radius: 3px;
+    }
+    .fig img { display: block; width: 100%; height: auto; }
+    .fig:focus-visible { outline: 1.5px solid var(--link); outline-offset: 3px; }
+    .fig-caption { display: none; }
+    /* Enlarged: the figure grows in its own column; the text keeps its place on the right */
+    .papers li.has-fig.open { grid-template-columns: 220px 1fr; grid-template-rows: auto 1fr; }
+    .papers li.has-fig.open > .fig {
+      grid-row: 1 / span 2;
+      width: 220px; height: 220px;
+      margin-top: -1px;
+      cursor: zoom-out;
+    }
+    .papers li.has-fig.open > .fig-caption {
+      display: block;
+      grid-column: 2;
+      margin: 8px 0 0;
+      color: var(--light);
+      font-size: 14.5px;
+      font-style: italic;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .papers li.has-fig, .papers li.has-fig > .fig { transition: none; }
+    }
+
+    .title { font-size: 1em; font-weight: 600; line-height: 1.5; }
+    .subtitle { font-weight: 400; color: var(--muted); }
+
+    .venue {
+      margin-top: 2px;
+      font-size: 15.5px;
+    }
+
+
+    details { margin-top: 4px; }
+
+
+    summary {
+      display: inline;
+      cursor: pointer;
+      color: var(--link);
+      font-size: 15px;
+      list-style: none;
+    }
+
+    summary::-webkit-details-marker { display: none; }
+    summary::before { content: "[Abstract]"; }
+    details[open] summary::before { content: "[Hide abstract]"; }
+
+    details .abstract {
+      margin: 8px 0 4px;
+      padding: 12px 16px;
+      background: #f0f0ee;
+      border-radius: 4px;
+      font-size: 15.5px;
+      line-height: 1.6;
+    }
+
+    /* Talks: paper title, then one plain line per venue with the date at the end */
+    .talk { margin: 0 0 20px; }
+    .venues { display: block; margin-top: 2px; font-size: 15.5px; }
+    .venues tbody, .venues tr { display: block; }
+    .venues tr { padding: 1px 0 1px 1.1em; text-indent: -0.6em; }
+    .venues tr::before { content: "\2013\00a0"; color: var(--light); }
+    .venues td { display: inline; padding: 0; }
+    .venues .date { color: var(--light); font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+    .venues .date::before { content: ", "; color: var(--text); }
+
+    .misc p { margin-bottom: 8px; }
+
+    footer {
+      margin-top: 64px;
+      color: var(--light);
+      font-size: 14px;
+    }
+
+    @media (max-width: 800px) {
+      body { font-size: 16.5px; }
+      main { margin: 56px auto 48px; padding: 0 24px; }
+      h1 { font-size: 29px; }
+      .news { grid-template-columns: 1fr; row-gap: 0; }
+      .news dd { margin-bottom: 10px; }
+      .papers li.has-fig { grid-template-columns: 60px 1fr; column-gap: 16px; }
+      .papers li.has-fig > .fig { width: 60px; height: 60px; }
+      .papers li.has-fig.open { grid-template-columns: 150px 1fr; }
+      .papers li.has-fig.open > .fig { width: 150px; height: 150px; }
+    }
+
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1>Chen Zhibin</h1>
+
+    <section>
+      <h2>About</h2>
+      <p>
+        I am an M.A. student in Logic and Philosophy of Science at the
+        <a href="https://www.philosophie.lmu.de/mcmp/en/">Munich Center for Mathematical Philosophy</a> (MCMP),
+        LMU Munich.
+        I am writing my master&rsquo;s thesis on the probability and logic of conditionals, supervised by
+        <a href="https://www.philosophie.lmu.de/mcmp/en/people/contact-page/hannes-leitgeb-4769c328.html">Hannes Leitgeb</a> and
+        <a href="https://www.philosophie.lmu.de/mcmp/en/people/contact-page/stephan-hartmann-6dff5dee.html">Stephan Hartmann</a>.
+        Before that I studied philosophy at <a href="https://hiw.kuleuven.be/en">KU Leuven</a> (Belgium).
+        I work in epistemology, general philosophy of science, logic, metaphysics,
+        and social choice theory.
+      </p>
+      <!-- Placeholder: link the public CV here once it is ready, e.g. <a href="cv.pdf">CV</a> -->
+      <p class="meta">
+        Email: <span id="email">chen.zhibin [at] campus.lmu.de</span>
+        <script>
+          // Assemble the address at load time so the plain HTML never contains it.
+          (function () {
+            var a = ["chen.zhibin", "campus.lmu.de"].join("@");
+            var el = document.getElementById("email");
+            el.innerHTML = '<a href="mailto:' + a + '">' + a + '</a>';
+          })();
+        </script>
+        &middot; <a href="https://philpeople.org/profiles/chen-zhibin">PhilPeople</a>
+        &middot; <a href="https://orcid.org/0009-0006-9560-7033">ORCID</a>
+        <!-- CV: add once the public version is ready, e.g. &middot; <a href="cv.pdf">CV (PDF)</a> -->
+      </p>
+    </section>
+
+    <!-- News: empty for now. To add an item, uncomment and fill in.
+    <section>
+      <h2>News</h2>
+      <dl class="news">
+        <dt>MM.YYYY</dt>
+        <dd>...</dd>
+      </dl>
+    </section>
+    -->
+
+    <section>
+      <h2>Publications</h2>
+      <ul class="papers">
+        <!-- preview only -->
+        <li class="has-fig">
+          <button class="fig" type="button" aria-expanded="false" aria-label="Enlarge illustration"><img src="img/agreeing.svg" data-full="img/agreeing-full.svg" alt="Illustration: a loop of expert opinions winding around the null effect" width="88" height="88"></button>
+          <div>
+          <div class="title">Agreeing That It Matters: <span class="subtitle">The Topology of Agreed Causal Relevance in Probabilistic Aggregation</span></div>
+          <div class="venue"><i>Proceedings of the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)</i>, forthcoming.</div>
+          <details>
+            <summary></summary>
+            <div class="abstract">Proves, using topological social choice theory, that no pooling rule can always preserve several forms of consensus (e.g. causal) in probabilistic judgment aggregation.</div>
+          </details>
+          </div>
+          <p class="fig-caption">A loop of opinions around the null effect.</p>
+        </li>
+        <li class="has-fig">
+          <button class="fig" type="button" aria-expanded="false" aria-label="Enlarge illustration"><img src="img/countering.svg" data-full="img/countering-full.svg" alt="Illustration: object-first versus fact-first counterfactuals about the number 13" width="88" height="88"></button>
+          <div>
+          <div class="title">Countering Indispensabilist Platonism: <span class="subtitle">The Counterfactual Model and Distinctively Mathematical Explanations</span></div>
+          <div class="venue"><i>Philosophy of Science</i> (PSA 2026 Contributed Papers Proceedings), forthcoming.</div>
+          <!-- Abstract: uncomment and fill in once ready
+          <details>
+            <summary></summary>
+            <div class="abstract">...</div>
+          </details>
+          -->
+          </div>
+          <p class="fig-caption">Object-first versus fact-first.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Work in Progress</h2>
+      <ul class="papers">
+        <li>
+          <div class="title">Non-Vacuist Counterpossible Semantics and the Mathematical Test for Alternative Logic</div>
+        </li>
+        <li><div class="title">Abductive Reasoning and Evidential Bearing: <span class="subtitle">Explanations in Bayesian Confirmation</span></div></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Talks</h2>
+
+      <!-- preview only -->
+      <div class="talk">
+        <div class="title">Agreeing That It Matters: <span class="subtitle">The Topology of Agreed Causal Relevance in Probabilistic Aggregation</span></div>
+        <table class="venues">
+          <tr><td>26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027), [location]</td><td class="date">[date]</td></tr>
+        </table>
+      </div>
+      
+      <div class="talk">
+        <div class="title">Non-Vacuist Counterpossible Semantics and the Mathematical Test for Alternative Logic</div>
+        <table class="venues">
+          <tr><td><a href="https://www.philosophie.lmu.de/mcmp/en/latest-news/events-overview/event/universality-and-indifference-is-logic-neutral-9423941a.html">Universality and Indifference: Is Logic Neutral?</a>, LMU Munich</td><td class="date">11/2026</td><td> &middot; <a class="material" href="../cm.pdf">[Poster]</a></td></tr>
+        </table>
+      </div>
+
+      <div class="talk">
+        <div class="title">Abductive Reasoning and Evidential Bearing: <span class="subtitle">Explanations in Bayesian Confirmation</span></div>
+        <table class="venues">
+          <tr><td><a href="https://analyticphilosophy.eu/ecap12/">12th European Congress of Analytic Philosophy (ECAP)</a>, Complutense, Madrid</td><td class="date">08/2026</td></tr>
+        </table>
+      </div>
+
+      <div class="talk">
+        <div class="title">Countering Indispensabilist Platonism</div>
+        <table class="venues">
+          <tr><td><a href="https://psa26.oa-event.com/">30th Biennial Meeting of the Philosophy of Science Association (PSA)</a>, UCSD</td><td class="date">11/2026</td></tr>
+          <tr><td><a href="https://sites.google.com/view/euro-metaphysics-congress/conference-program">Inaugural European Congress for Metaphysics</a>, LMU Munich</td><td class="date">07/2026</td></tr>
+          <tr><td><a href="https://socmetsci.org/2026">11th Society for the Metaphysics of Science Conference (SMS)</a>, University of Toronto</td><td class="date">05/2026</td><td> &middot; <a class="material" href="../sms26.pdf">[Handout]</a></td></tr>
+        </table>
+      </div>
+
+      <div class="talk">
+        <div class="title">Representational Talk in Neuroscientific Explanations <span class="subtitle">(with Wanqi Chen)</span></div>
+        <table class="venues">
+          <tr><td><a href="https://www.socphilpsych.org/meetings.html">51st Annual Meeting of the Society for Philosophy &amp; Psychology (SPP)</a>, Cornell</td><td class="date">06/2025</td></tr>
+          <tr><td><a href="https://sites.google.com/view/understandingneuralreprentatio/home/schedule">Understanding Neural Representation Conference</a>, Rutgers (Newark)</td><td class="date">05/2025</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section class="misc">
+      <h2>Summer Schools</h2>
+      <p>
+        <a href="https://hamburgersommerkurs.wordpress.com/">Hamburg/Vienna 2026</a> (Kit Fine) &middot;
+        <a href="https://socmetsci.org/2025-summer-school">SMS 2025</a> (Daniel Kostic &amp; James Woodward) &middot;
+        <a href="https://www.mathsummer.philosophie.uni-muenchen.de/">MCMP 2024</a> (Jingyi Wu &amp; Sara Uckelman).
+      </p>
+    </section>
+
+    <footer>Last revised in December 2026.</footer>
+  </main>
+  <script>
+    // Paper illustrations: click to enlarge in place (swaps in the labelled version), click again or Esc to shrink.
+    (function () {
+      function setOpen(btn, open) {
+        var li = btn.parentElement, img = btn.querySelector("img");
+        if (!img.dataset.thumb) img.dataset.thumb = img.getAttribute("src");
+        li.classList.toggle("open", open);
+        img.src = open ? img.dataset.full : img.dataset.thumb;
+        btn.setAttribute("aria-expanded", open);
+        btn.setAttribute("aria-label", open ? "Shrink illustration" : "Enlarge illustration");
+      }
+      document.querySelectorAll(".fig").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          setOpen(btn, btn.getAttribute("aria-expanded") !== "true");
+        });
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key !== "Escape") return;
+        document.querySelectorAll('.fig[aria-expanded="true"]').forEach(function (b) { setOpen(b, false); });
+      });
+    })();
+  </script>
+</body>
+</html>
