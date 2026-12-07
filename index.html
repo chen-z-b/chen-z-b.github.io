@@ -3,131 +3,169 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <title>Chen Zhibin</title>
+  <meta name="description" content="Chen Zhibin, M.A. student in Logic and Philosophy of Science at the Munich Center for Mathematical Philosophy (MCMP), LMU Munich.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23f9fafb'/%3E%3Ctext x='16' y='23' font-family='Palatino,serif' font-size='22' text-anchor='middle' fill='%23c04000'%3EC%3C/text%3E%3C/svg%3E">
 
   <style>
     :root {
-      --text: #171717;
-      --muted: #555555;
-      --light: #777777;
-      --rule: #d8d3ca;
-      --background: #ffffff;
+      --text: #1b1818;
+      --muted: #5a5555;
+      --light: #8a8484;
+      --rule: #ddd8cf;
+      --background: #f9fafb;
+      --link: #c04000;           /* mahogany */
+      --olive: rgba(128, 128, 0, 0.28);
     }
 
     body {
       margin: 0;
       background: var(--background);
       color: var(--text);
-      font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+      font-family: "Palatino Linotype", Palatino, "Book Antiqua", "TeX Gyre Pagella", Georgia, serif;
       font-size: 18px;
-      line-height: 1.58;
+      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
       text-rendering: optimizeLegibility;
     }
 
     main {
-      max-width: 620px;
-      margin: 104px auto 80px;
-      padding: 0 34px;
+      max-width: 640px;
+      margin: 96px auto 72px;
+      padding: 0 32px;
     }
 
     h1 {
-      margin: 0 0 18px;
-      font-size: 43px;
+      margin: 0 0 10px;
+      font-size: 42px;
       font-weight: normal;
-      line-height: 1.08;
+      line-height: 1.1;
       letter-spacing: 0.005em;
     }
 
     .affiliation {
-      margin: 0 0 52px;
+      margin: 0 0 48px;
       color: var(--muted);
       font-size: 17px;
-      line-height: 1.48;
     }
 
-    .affiliation p {
+    h2 {
+      margin: 44px 0 14px;
+      padding-bottom: 5px;
+      border-bottom: 1px solid var(--rule);
+      font-size: 15px;
+      font-weight: bold;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    p { margin: 0 0 12px; }
+
+    a {
+      position: relative;
+      z-index: 0;
+      color: var(--link);
+      text-decoration: none;
+    }
+
+    /* olive highlight that sweeps in from the left on hover */
+    a::before {
+      content: "";
+      position: absolute;
+      inset: 0 -1px;
+      z-index: -1;
+      background: var(--olive);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 0.35s ease;
+    }
+
+    a:hover::before,
+    a:focus-visible::before { transform: scaleX(1); }
+
+    .meta {
+      color: var(--light);
+      font-size: 15.5px;
+    }
+
+    /* News: date column + text */
+    .news {
+      display: grid;
+      grid-template-columns: 5.2em 1fr;
+      column-gap: 14px;
+      row-gap: 8px;
       margin: 0;
     }
 
-    .feature {
-      margin: 0 0 42px;
-      padding: 24px 0 0;
-      border-top: 1px solid var(--rule);
+    .news dt {
+      color: var(--light);
+      font-size: 15.5px;
+      font-variant-numeric: lining-nums tabular-nums;
+      padding-top: 2px;
     }
 
-    .feature-label {
-      margin: 0 0 7px;
-      color: var(--light);
-      font-size: 15px;
+    .news dd { margin: 0; }
+
+    /* Papers */
+    .papers {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .papers li { margin: 0 0 18px; }
+
+    .title { font-weight: bold; }
+
+    .venue {
+      margin-top: 2px;
       font-style: italic;
     }
 
-    .feature-main {
-      margin: 0;
-    }
-
-    .feature-link {
-      color: var(--text);
-      font-size: 22px;
-      line-height: 1.35;
-      text-decoration: none;
-      border-bottom: 1px solid #8f8f8f;
-    }
-
-    .feature-link:hover {
-      border-bottom-color: var(--text);
-    }
-
-    .pdf-note {
-      margin-left: 8px;
-      color: var(--light);
-      font-size: 15px;
-    }
-
-    .contact {
-      margin: 0;
+    .presented {
+      margin-top: 3px;
       color: var(--muted);
-      font-size: 17px;
+      font-size: 16px;
     }
 
-    a {
-      color: var(--text);
-      text-decoration: none;
-      border-bottom: 1px solid #9b9b9b;
+    details { margin-top: 4px; }
+
+    summary {
+      display: inline;
+      cursor: pointer;
+      color: var(--link);
+      font-size: 15.5px;
+      list-style: none;
     }
 
-    a:hover {
-      border-bottom-color: var(--text);
+    summary::-webkit-details-marker { display: none; }
+    summary::before { content: "[Abstract]"; }
+    details[open] summary::before { content: "[Hide abstract]"; }
+
+    details .abstract {
+      margin: 8px 0 4px;
+      padding: 12px 16px;
+      background: #f0f0ee;
+      border-radius: 4px;
+      font-size: 16px;
+      line-height: 1.55;
+    }
+
+    .misc p { margin-bottom: 8px; }
+
+    footer {
+      margin-top: 56px;
+      color: var(--light);
+      font-size: 14.5px;
+      font-style: italic;
     }
 
     @media (max-width: 640px) {
-      main {
-        margin: 64px auto 56px;
-        padding: 0 26px;
-      }
-
-      h1 {
-        font-size: 36px;
-      }
-
-      .affiliation {
-        font-size: 16.5px;
-        margin-bottom: 44px;
-      }
-
-      .feature {
-        margin-bottom: 36px;
-      }
-
-      .feature-link {
-        font-size: 20px;
-      }
-
-      .contact {
-        font-size: 16.5px;
-      }
+      body { font-size: 17px; }
+      main { margin: 56px auto 48px; padding: 0 24px; }
+      h1 { font-size: 35px; }
+      .news { grid-template-columns: 1fr; row-gap: 0; }
+      .news dd { margin-bottom: 10px; }
     }
   </style>
 </head>
@@ -135,11 +173,95 @@
 <body>
   <main>
     <h1>Chen Zhibin</h1>
+    <p class="affiliation">Munich Center for Mathematical Philosophy (MCMP), LMU Munich</p>
 
-    <section class="affiliation">
-    </p>
-      <p>Munich Center for Mathematical Philosophy (MCMP), LMU Munich</p>
+    <section>
+      <h2>About</h2>
+      <p>
+        I am an M.A. student in Logic and Philosophy of Science at the MCMP, LMU Munich.
+        Before that I studied philosophy at KU Leuven (B.A.).
+        I work in epistemology, general philosophy of science, logic, metaphysics,
+        and social choice theory.
+      </p>
+      <!-- Placeholder: link the public CV here once it is ready, e.g. <a href="cv.pdf">CV</a> -->
+      <p class="meta">CV (PDF): coming soon</p>
     </section>
+
+    <section>
+      <h2>News</h2>
+      <dl class="news">
+        <dt>11.2026</dt>
+        <dd>
+          Presented &ldquo;Countering Indispensabilist Platonism&rdquo; at
+          <a href="https://psa26.oa-event.com/">PSA 2026</a> (UCSD); the paper appears in the
+          PSA 2026 proceedings of <i>Philosophy of Science</i>.
+        </dd>
+
+        <dt>11.2026</dt>
+        <dd>
+          Talk at
+          <a href="https://www.philosophie.lmu.de/mcmp/en/latest-news/events-overview/event/universality-and-indifference-is-logic-neutral-9423941a.html"><i>Universality and Indifference: Is Logic Neutral?</i></a>,
+          LMU Munich.
+        </dd>
+
+        <dt>08.2026</dt>
+        <dd>
+          Talk at the <a href="https://analyticphilosophy.eu/ecap12/">12th European Congress of Analytic Philosophy</a>
+          (ECAP 12), Complutense, Madrid.
+        </dd>
+
+        <dt>07.2026</dt>
+        <dd>
+          Talk at the <a href="https://sites.google.com/view/euro-metaphysics-congress/conference-program">Inaugural European Congress for Metaphysics</a>,
+          LMU Munich.
+        </dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Publications</h2>
+      <ul class="papers">
+        <li>
+          <div class="title">Countering Indispensabilist Platonism: The Counterfactual Model and Distinctively Mathematical Explanations</div>
+          <div class="venue">Philosophy of Science (PSA 2026 Contributed Papers Proceedings), forthcoming.</div>
+          <details>
+            <summary></summary>
+            <div class="abstract">Abstract coming soon.</div>
+          </details>
+          <div class="presented">
+            Presented at
+            <a href="https://psa26.oa-event.com/">PSA 2026</a> (UCSD) &middot;
+            <a href="https://sites.google.com/view/euro-metaphysics-congress/conference-program">European Congress for Metaphysics</a> (LMU Munich) &middot;
+            <a href="https://socmetsci.org/2026">SMS 2026</a> (Toronto; <a href="sms26.pdf">handout</a>)
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Work in Progress</h2>
+      <ul class="papers">
+        <li><div class="title">Non-Vacuist Counterpossible Semantics and the Mathematical Test for Alternative Logic</div></li>
+        <li><div class="title">Abductive Reasoning and Evidential Bearing: Explanations in Bayesian Confirmation</div></li>
+      </ul>
+    </section>
+
+    <section class="misc">
+      <h2>Misc.</h2>
+      <p>
+        Summer schools:
+        <a href="https://hamburgersommerkurs.wordpress.com/">Hamburg/Vienna 2026</a> (Kit Fine) &middot;
+        <a href="https://socmetsci.org/2025-summer-school">SMS 2025</a> (Daniel Kostic &amp; James Woodward) &middot;
+        <a href="https://www.mathsummer.philosophie.uni-muenchen.de/">MCMP 2024</a>.
+      </p>
+      <p>Reading groups: MCMP Carnap Reading Group (Winter 2026/27).</p>
+      <p>
+        Co-founder of Radiant Youths, a volunteer network that helps first-generation
+        students in rural Teochew apply to university.
+      </p>
+    </section>
+
+    <footer>Last revised on December 2026.</footer>
   </main>
 </body>
 </html>
