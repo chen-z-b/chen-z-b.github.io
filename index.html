@@ -149,9 +149,6 @@
     .venues .date { width: 4.8em; text-align: right; color: var(--light); font-size: 13.5px;
       font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
 
-    /* email written out against scrapers */
-    .email { font-family: "Courier New", Courier, monospace; font-size: 0.95em; color: var(--muted); }
-    .email i { font-style: italic; padding: 0 0.35em; }
 
     .misc p { margin-bottom: 8px; }
 
@@ -186,7 +183,15 @@
       </p>
       <!-- Placeholder: link the public CV here once it is ready, e.g. <a href="cv.pdf">CV</a> -->
       <p class="meta">
-        Email: <span class="email">chen<i>dot</i>zhibin<i>at</i>campus<i>dot</i>lmu<i>dot</i>de</span>
+        Email: <span id="email">chen.zhibin [at] campus.lmu.de</span>
+        <script>
+          // Assemble the address at load time so the plain HTML never contains it.
+          (function () {
+            var a = ["chen.zhibin", "campus.lmu.de"].join("@");
+            var el = document.getElementById("email");
+            el.innerHTML = '<a href="mailto:' + a + '">' + a + '</a>';
+          })();
+        </script>
         &middot; CV (PDF): coming soon
       </p>
     </section>
