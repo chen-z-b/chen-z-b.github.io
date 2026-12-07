@@ -48,12 +48,11 @@
 
     :root {
       --text: #1b1818;
-      --muted: #4a4545;
-      --light: #6e6868;
+      --muted: #1b1818;          /* secondary text now same as body */
+      --light: #6b6565;          /* the one grey: dates, footer */
       --rule: #ddd8cf;
       --background: #fcfcfd;
       --link: #c04000;           /* mahogany */
-      --olive: rgba(128, 128, 0, 0.28);
     }
 
     body {
@@ -83,36 +82,27 @@
 
 
     h2 {
-      margin: 56px 0 18px;
-      padding-bottom: 5px;
-      border-bottom: 1px solid var(--rule);
-      font-size: 14.5px;
+      margin: 52px 0 14px;
+      font-size: 21px;
       font-weight: 600;
-      color: var(--muted);
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
+      line-height: 1.3;
     }
 
     p { margin: 0 0 12px; }
 
     a {
       color: var(--link);
-      text-decoration: none;
-      /* olive highlight that sweeps in from the left on hover;
-         drawn as a background so it follows links that wrap across lines */
-      background-image: linear-gradient(var(--olive), var(--olive));
-      background-repeat: no-repeat;
-      background-position: 0 0;
-      background-size: 0% 100%;
-      transition: background-size 0.45s ease;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 2px;
+      text-decoration-color: rgba(192, 64, 0, 0.45);
     }
 
     a:hover,
-    a:focus-visible { background-size: 100% 100%; }
+    a:focus-visible { text-decoration-color: currentColor; }
 
     .meta {
-      color: var(--muted);
-      font-size: 14.5px;
+      font-size: 15.5px;
     }
 
     /* News: date column + text */
@@ -146,21 +136,23 @@
     .subtitle { font-weight: 400; color: var(--muted); }
 
     .venue {
-      margin-top: 3px;
-      color: var(--muted);
-      font-size: 15px;
+      margin-top: 2px;
+      font-size: 15.5px;
     }
 
 
     details { margin-top: 4px; }
 
-    .material { font-size: 14px; }
 
     summary {
       display: inline;
       cursor: pointer;
       color: var(--link);
-      font-size: 14.5px;
+      font-size: 15px;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 2px;
+      text-decoration-color: rgba(192, 64, 0, 0.45);
       list-style: none;
     }
 
@@ -177,14 +169,15 @@
       line-height: 1.6;
     }
 
-    /* Talks: paper title, then venue rows with the date flush right (as in the CV) */
-    .talk { margin: 0 0 22px; }
-    .venues { width: 100%; border-collapse: collapse; margin-top: 4px; font-size: 15px; color: var(--muted); }
-    .venues td { padding: 2px 0; vertical-align: top; }
-    .venues td:first-child { padding-left: 1.2em; padding-right: 16px; }
-    .venues .date { width: 4.8em; text-align: right; color: var(--light); font-size: 14.5px;
-      font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
-
+    /* Talks: paper title, then one plain line per venue with the date at the end */
+    .talk { margin: 0 0 20px; }
+    .venues { display: block; margin-top: 2px; font-size: 15.5px; }
+    .venues tbody, .venues tr { display: block; }
+    .venues tr { padding: 1px 0 1px 1.1em; text-indent: -0.6em; }
+    .venues tr::before { content: "\2013\00a0"; color: var(--light); }
+    .venues td { display: inline; padding: 0; }
+    .venues .date { color: var(--light); font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+    .venues .date::before { content: ", "; color: var(--text); }
 
     .misc p { margin-bottom: 8px; }
 
@@ -202,13 +195,6 @@
       .news dd { margin-bottom: 10px; }
     }
 
-    /* phones: put the date under the venue instead of in a squeezed right column */
-    @media (max-width: 600px) {
-      .venues tr { display: block; padding: 3px 0; }
-      .venues td { display: block; padding: 0; }
-      .venues td:first-child { padding-right: 0; }
-      .venues .date { width: auto; text-align: left; padding-left: 1.2em; font-size: 13.5px; }
-    }
   </style>
 </head>
 
@@ -307,7 +293,7 @@
       <div class="talk">
         <div class="title">Non-Vacuist Counterpossible Semantics and the Mathematical Test for Alternative Logic</div>
         <table class="venues">
-          <tr><td><a href="https://www.philosophie.lmu.de/mcmp/en/latest-news/events-overview/event/universality-and-indifference-is-logic-neutral-9423941a.html">Universality and Indifference: Is Logic Neutral?</a>, LMU Munich &middot; <a class="material" href="cm.pdf">[Poster]</a></td><td class="date">11/2026</td></tr>
+          <tr><td><a href="https://www.philosophie.lmu.de/mcmp/en/latest-news/events-overview/event/universality-and-indifference-is-logic-neutral-9423941a.html">Universality and Indifference: Is Logic Neutral?</a>, LMU Munich</td><td class="date">11/2026</td><td> &middot; <a class="material" href="cm.pdf">[Poster]</a></td></tr>
         </table>
       </div>
 
@@ -323,7 +309,7 @@
         <table class="venues">
           <tr><td><a href="https://psa26.oa-event.com/">30th Biennial Meeting of the Philosophy of Science Association (PSA)</a>, UCSD</td><td class="date">11/2026</td></tr>
           <tr><td><a href="https://sites.google.com/view/euro-metaphysics-congress/conference-program">Inaugural European Congress for Metaphysics</a>, LMU Munich</td><td class="date">07/2026</td></tr>
-          <tr><td><a href="https://socmetsci.org/2026">11th Society for the Metaphysics of Science Conference (SMS)</a>, University of Toronto &middot; <a class="material" href="sms26.pdf">[Handout]</a></td><td class="date">05/2026</td></tr>
+          <tr><td><a href="https://socmetsci.org/2026">11th Society for the Metaphysics of Science Conference (SMS)</a>, University of Toronto</td><td class="date">05/2026</td><td> &middot; <a class="material" href="sms26.pdf">[Handout]</a></td></tr>
         </table>
       </div>
 
